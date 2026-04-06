@@ -14,6 +14,8 @@ O repositório implementa uma **Rede Neural Convolucional (CNN)** simples, trein
 - ship
 - truck
 
+  <img width="480" height="367" alt="image" src="https://github.com/user-attachments/assets/21aa32e7-51f3-426e-9d97-36b4db555ca9" />
+
 Além do treinamento e da avaliação no conjunto de teste do CIFAR-10, o projeto também realiza **inferência em imagens externas** usando um modelo previamente treinado.
 
 ---
