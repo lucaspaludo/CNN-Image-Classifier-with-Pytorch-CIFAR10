@@ -1,7 +1,16 @@
 # CNN Image Classifier with PyTorch - CIFAR-10
 
 Projeto de classificação de imagens com **PyTorch** utilizando o dataset **CIFAR-10**.  
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-red?logo=pytorch">
+  <img src="https://img.shields.io/badge/Dataset-CIFAR--10-blue">
+  <img src="https://img.shields.io/badge/Task-Image%20Classification-green">
+  <img src="https://img.shields.io/badge/Status-Completed-success">
+</p>
+
 O repositório implementa uma **Rede Neural Convolucional (CNN)** simples, treinada para classificar imagens em **10 classes**:
+
 
 <img width="480" height="367" alt="image" src="https://github.com/user-attachments/assets/21aa32e7-51f3-426e-9d97-36b4db555ca9" />
 
