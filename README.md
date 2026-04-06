@@ -3,18 +3,7 @@
 Projeto de classificação de imagens com **PyTorch** utilizando o dataset **CIFAR-10**.  
 O repositório implementa uma **Rede Neural Convolucional (CNN)** simples, treinada para classificar imagens em **10 classes**:
 
-- plane
-- car
-- bird
-- cat
-- deer
-- dog
-- frog
-- horse
-- ship
-- truck
-
-  <img width="480" height="367" alt="image" src="https://github.com/user-attachments/assets/21aa32e7-51f3-426e-9d97-36b4db555ca9" />
+<img width="480" height="367" alt="image" src="https://github.com/user-attachments/assets/21aa32e7-51f3-426e-9d97-36b4db555ca9" />
 
 Além do treinamento e da avaliação no conjunto de teste do CIFAR-10, o projeto também realiza **inferência em imagens externas** usando um modelo previamente treinado.
 
