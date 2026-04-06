@@ -6,7 +6,6 @@ Projeto de classificação de imagens com **PyTorch** utilizando o dataset **CIF
   <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-red?logo=pytorch">
   <img src="https://img.shields.io/badge/Dataset-CIFAR--10-blue">
   <img src="https://img.shields.io/badge/Task-Image%20Classification-green">
-  <img src="https://img.shields.io/badge/Status-Completed-success">
 </p>
 
 O repositório implementa uma **Rede Neural Convolucional (CNN)** simples, treinada para classificar imagens em **10 classes**:
@@ -34,14 +33,16 @@ Este projeto tem como finalidade demonstrar, de forma prática, um pipeline clá
 
 ---
 
-## Estrutura do repositório
+## Requisitos
+
+### Ambiente
+- Python ≥ 3.8
+- Sistema operacional: Windows, Linux ou macOS
+- (Opcional) GPU com CUDA
+
+---
+
+### Dependências
 
 ```bash
-CNN-Image-Classifier-with-Pytorch-CIFAR10/
-├── main.ipynb
-├── trained_net.pth
-├── example1.jpg
-├── example2.jpg
-├── example3.jpg
-├── example4.jpg
-└── example5.jpg
+pip install torch torchvision pillow numpy
